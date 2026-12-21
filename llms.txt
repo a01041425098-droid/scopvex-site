@@ -1,0 +1,53 @@
+# SCOPVEX
+
+> SCOPVEX is a B2B supplier of OEM-compatible aftermarket flexible endoscope repair parts for Olympus, PENTAX and Fujinon scopes. Based in Daejeon, Republic of Korea (SAEBO Energy Co., Ltd.), the catalog lists 114 part numbers across 18 categories. Every item is quoted on request — send an RFQ with part numbers and quantities.
+
+## Key facts
+
+- Brand: SCOPVEX
+- Company: SAEBO Energy Co., Ltd.
+- Website: https://scopvex.com/
+- Spanish version: https://scopvex.com/?lang=es
+- Catalog: 114 part numbers, 18 categories
+- Compatibility: Olympus (105 part numbers), PENTAX (54), Fujinon (53); 46 universal-fit parts; 2 Machida-fit parts listed under All Parts
+- Pricing: Price on request — quotes are per part and quantity
+- Catalog PDF (8 pages): https://scopvex.com/assets/SAEBO-Endoscope-Repair-Parts-Catalog-2026-noprice.pdf
+- Contact email: a01041425098@gmail.com
+- Telephone: +82-1522-1506
+- Address: 116-1, Beotkkot-gil, Daedeok-gu, Daejeon, Republic of Korea
+- Reply time: by email within 1 business day (KST)
+
+## How ordering works
+
+1. Search or filter the 114-part table by scope model (e.g. GIFQ140, CFQ140, GIF-H260) or part number.
+2. Add the required parts and quantities to the Inquiry List.
+3. Send the RFQ by email, or copy the generated request text into your own email.
+4. SCOPVEX replies with price, lead time and shipping.
+
+## Categories (18)
+
+- 01 Bending Section — 9 part numbers (e.g. BSTOLYCFQ14012.9)
+- 02 Biopsy Channel — 10 part numbers (e.g. BYCOLYALL2.6)
+- 03 Suction Channel — 1 part number (SUCOLYMJT3.7X1850)
+- 04 Air / Water Channel — 5 part numbers (e.g. AWCGNRALL2.0X1000)
+- 05 Illumination Bundle — 3 part numbers (e.g. ILBGeneralALLBRO)
+- 06 Insertion Tube — 16 part numbers (e.g. ITOLYGIFQ14010.5X1050)
+- 07 Umbilical Light Guide Tube — 3 part numbers (e.g. LGOLYMJT13.0X1446)
+- 08 Bending Rubber — 16 part numbers (e.g. BRGNRALL12.9)
+- 09 Angulation Coil Pipe — 4 part numbers (e.g. CPGNRALL0.8)
+- 10 Bending Mesh — 13 part numbers (e.g. BMGNRALL13.8)
+- 11 Angulation Wire — 6 part numbers (e.g. AWGNRALL0.25; supplied per meter)
+- 12 Air / Water Nozzle — 2 part numbers (AWNOLYGAS, AWNOLYCOL)
+- 13 Light Guide Cable — 2 part numbers (LGCSTZGNRMJT, 2300 mm / 3000 mm)
+- 14 Leakage Tester — 3 part numbers (Olympus / PENTAX / Fujinon connectors)
+- 15 Water Bottle — 2 part numbers (WBOLY, WBFJ)
+- 16 Air / Water & Suction Valve — 4 part numbers (AW0010, SW0020, AW0030, SW0040)
+- 17 Olympus Coil Pipe Assembly — 12 part numbers (OCPA1001–OCPA1012)
+- 18 Olympus Stress Boot — 3 items listed by insertion tube Ø (9.8 / 9.2 / 9.0 mm; part number pending)
+
+## Notes
+
+- OEM-compatible aftermarket parts, not OEM-branded. Brand names and model numbers (Olympus, PENTAX, Fujinon, Machida) are used for compatibility reference only.
+- No prices are published on the website; every part is quoted on request.
+- Parts are supplied new; serial-specific inspection and function video is available on request.
+- Duplicate part numbers carry a size or variant note (e.g. LGCSTZGNRMJT 2300 mm / 3000 mm; BYCOLYALL3.2 transparent / white).
