@@ -7,8 +7,8 @@
 - Brand: SCOPVEX
 - Company: SAEBO Energy Co., Ltd.
 - Website: https://scopvex.com/
-- Spanish version: https://scopvex.com/?lang=es
-- Catalog: 114 part numbers, 18 categories
+- Spanish version: https://scopvex.com/es/ (static Spanish page — same 114-part table and RFQ list)
+- Catalog: 114 part numbers, 18 categories — the full 114-item table (part no., category, compatibility, fits models, specs) is published as plain HTML on https://scopvex.com/ and is readable without JavaScript
 - Compatibility: Olympus (105 part numbers), PENTAX (54), Fujinon (53); 46 universal-fit parts; 2 Machida-fit parts listed under All Parts
 - Pricing: Price on request — quotes are per part and quantity
 - Catalog PDF (8 pages): https://scopvex.com/assets/SAEBO-Endoscope-Repair-Parts-Catalog-2026-noprice.pdf
@@ -48,6 +48,6 @@
 ## Notes
 
 - OEM-compatible aftermarket parts, not OEM-branded. Brand names and model numbers (Olympus, PENTAX, Fujinon, Machida) are used for compatibility reference only.
-- No prices are published on the website; every part is quoted on request.
+- No prices are published on the website; every part is quoted on request (shown as "Price on request" / "Precio bajo consulta").
 - Parts are supplied new; serial-specific inspection and function video is available on request.
 - Duplicate part numbers carry a size or variant note (e.g. LGCSTZGNRMJT 2300 mm / 3000 mm; BYCOLYALL3.2 transparent / white).
