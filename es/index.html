@@ -444,46 +444,112 @@ input,select,textarea{font:inherit}
 </style>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@type": "Organization",
- "@id": "https://scopvex.com/#organization",
- "name": "SCOPVEX",
- "legalName": "SAEBO Energy Co., Ltd.",
- "url": "https://scopvex.com/",
- "logo": "https://scopvex.com/logo.png",
- "email": "a01041425098@gmail.com",
- "telephone": "+82-1522-1506",
- "address": {
-  "@type": "PostalAddress",
-  "streetAddress": "116-1, Beotkkot-gil, Daedeok-gu",
-  "addressLocality": "Daejeon",
-  "addressCountry": "KR"
- },
- "description": "OEM-compatible aftermarket flexible endoscope repair parts — 114 part numbers in 18 categories for Olympus, PENTAX and Fujinon scopes."
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "WebSite",
- "@id": "https://scopvex.com/#website",
- "url": "https://scopvex.com/",
- "name": "SCOPVEX",
- "inLanguage": [
-  "en",
-  "es"
- ],
- "publisher": {
-  "@id": "https://scopvex.com/#organization"
- },
- "potentialAction": {
-  "@type": "SearchAction",
-  "target": {
-   "@type": "EntryPoint",
-   "urlTemplate": "https://scopvex.com/?q={search_term_string}"
-  },
-  "query-input": "required name=search_term_string"
- }
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://scopvex.com/#organization",
+      "name": "SCOPVEX",
+      "legalName": "SAEBO Energy Co., Ltd.",
+      "url": "https://scopvex.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://scopvex.com/logo.png"
+      },
+      "image": "https://scopvex.com/og-image.png",
+      "email": "a01041425098@gmail.com",
+      "telephone": "+82-1522-1506",
+      "parentOrganization": {
+        "@id": "https://sbenergy.co.kr/#org"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116-1, Beotkkot-gil",
+        "addressLocality": "Daejeon",
+        "addressRegion": "Daedeok-gu",
+        "postalCode": "34344",
+        "addressCountry": "KR"
+      },
+      "areaServed": "Worldwide",
+      "knowsLanguage": [
+        "en",
+        "es"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "name": "Robert Kim — Export desk",
+          "email": "a01041425098@gmail.com",
+          "url": "https://sbenergy.co.kr/?lang=en&topic=medical#contact",
+          "availableLanguage": [
+            "en",
+            "es"
+          ],
+          "areaServed": "Worldwide"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+82-1522-1506",
+          "email": "a01041425098@gmail.com",
+          "availableLanguage": [
+            "en",
+            "es"
+          ],
+          "areaServed": "Worldwide"
+        }
+      ],
+      "description": "SCOPVEX is the flexible endoscope repair parts brand of SAEBO Energy Co., Ltd. (Daejeon, Republic of Korea). OEM-compatible aftermarket repair parts for Olympus, PENTAX and Fujinon scopes — 114 part numbers in 18 categories. No account needed · Reply within 1 business day (KST). Price confirmed in written quotation.",
+      "knowsAbout": [
+        {
+          "@type": "Thing",
+          "name": "Flexible endoscope repair parts"
+        },
+        {
+          "@type": "Thing",
+          "name": "OEM-compatible aftermarket endoscope spare parts"
+        },
+        {
+          "@type": "Thing",
+          "name": "Bending section and insertion tube"
+        },
+        {
+          "@type": "Thing",
+          "name": "Biopsy channel and air / water channel"
+        },
+        {
+          "@type": "Thing",
+          "name": "Leakage tester and air / water & suction valve"
+        },
+        {
+          "@type": "Thing",
+          "name": "Export packing and export documentation for endoscope parts"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scopvex.com/#website",
+      "url": "https://scopvex.com/",
+      "name": "SCOPVEX",
+      "inLanguage": [
+        "en",
+        "es"
+      ],
+      "publisher": {
+        "@id": "https://scopvex.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://scopvex.com/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -1483,7 +1549,7 @@ input,select,textarea{font:inherit}
 <div class="wrap">
 <div class="sec-head">
 <h2 class="sec-h2" data-i18n="trust_h2">Antes de pedir — los datos</h2>
-<p class="sec-lead" data-i18n="trust_lead">Términos clave de un vistazo — las condiciones finales se confirman en su cotización por escrito.</p>
+<p class="sec-lead" data-i18n="trust_lead">Términos clave de un vistazo — precio a consultar: Price confirmed in written quotation.</p>
 </div>
 <div class="trust-grid">
 <article class="tbox">
@@ -1504,8 +1570,18 @@ input,select,textarea{font:inherit}
 <p data-i18n="trust_4_d">DHL o FedEx cotizado a solicitud</p>
 <p class="pend" data-i18n="trust_4_p">DDP, pedido mínimo y devoluciones confirmados en su cotización</p>
 </article>
+<article class="tbox">
+<h3 data-i18n="trust_5_t">Documentos de exportación</h3>
+<p data-i18n="trust_5_d">Factura comercial y lista de empaque con el envío; Certificado de Origen (C/O): pregunte en su RFQ — se confirma en la cotización.</p>
+<p class="pend" data-i18n="trust_5_p">La factura proforma confirma el pedido · número de seguimiento incluido</p>
+</article>
+<article class="tbox">
+<h3 data-i18n="trust_6_t">Inspección antes del envío</h3>
+<p data-i18n="trust_6_d">Video de inspección y funcionamiento por número de serie de la unidad exacta, disponible a solicitud — grabado durante la inspección, antes de embalar y enviar.</p>
+<p class="pend" data-i18n="trust_6_p">Embalaje de exportación · categorías combinables en un pedido</p>
+</article>
 </div>
-<p class="trust-note" data-i18n="trust_note">Las condiciones exactas de garantía, envío y pago se confirman en su cotización por escrito.</p>
+<p class="trust-note" data-i18n="trust_note">Precio bajo consulta — Price confirmed in written quotation. Las condiciones exactas de garantía, envío y pago se confirman en su cotización por escrito.</p>
 </div>
 </section>
 <!-- Categories -->
@@ -1546,7 +1622,10 @@ input,select,textarea{font:inherit}
 <h2 class="rfqband-t" data-i18n="rfqband_t">¿Tiene una lista de números de parte?</h2>
 <p class="rfqband-d" data-i18n="rfqband_d">Añádalos a su Lista de consulta y envíe una sola solicitud — no necesita cuenta.</p>
 </div>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
 <button class="btn btn-primary" data-i18n="rfqband_btn" id="openDrawer2" type="button">Abrir lista de consulta</button>
+<a class="btn btn-ghost" href="https://sbenergy.co.kr/?lang=en&amp;topic=medical#contact" target="_blank" rel="noopener">Solicitud en línea →</a>
+</div>
 </div>
 </div>
 </section>
@@ -1565,7 +1644,9 @@ input,select,textarea{font:inherit}
 <div class="foot-col">
 <h3 class="foot-h" data-i18n="foot_contact_h">Contacto</h3>
 <p class="foot-p">116-1, Beotkkot-gil, Daedeok-gu<br/>Daejeon, Republic of Korea</p>
+<p class="foot-p"><strong>Robert Kim</strong> — Export desk (EN / ES)</p>
 <p class="foot-p"><a href="mailto:a01041425098@gmail.com">a01041425098@gmail.com</a></p>
+<p class="foot-p"><a href="https://sbenergy.co.kr/?lang=en&amp;topic=medical#contact" target="_blank" rel="noopener">Solicitar cotización en línea — sin cuenta (formulario en inglés)</a></p>
 <p class="foot-p"><span data-i18n="foot_tel">Tel.</span> +82-1522-1506</p>
 </div>
 <div class="foot-col">
@@ -1867,7 +1948,7 @@ en: {
   how_2_t: 'Send RFQ', how_2_d: 'No account needed. Enter company, country and email, and send your list.',
   how_3_t: 'Price & Lead Time Reply', how_3_d: 'We reply with price, lead time and shipping within 1 business day (KST).',
   trust_h2: 'Before you order — the facts',
-  trust_lead: 'Key terms at a glance — final terms are confirmed in your written quotation.',
+  trust_lead: 'Key terms at a glance — Price confirmed in written quotation.',
   trust_1_t: 'OEM-compatible, not OEM-branded',
   trust_1_d: 'Aftermarket parts made to fit Olympus, PENTAX and Fujinon scopes. Brand names and model numbers are used for compatibility reference only.',
   trust_2_t: 'Condition & packing',
@@ -1875,7 +1956,13 @@ en: {
   trust_2_p: 'Export packing · categories can be combined in one order',
   trust_3_t: 'Warranty', trust_3_d: 'Warranty period and scope are confirmed in your quotation.',
   trust_4_t: 'Shipping & terms', trust_4_d: 'DHL or FedEx quoted on request', trust_4_p: 'DDP, MOQ and returns confirmed in your quotation',
-  trust_note: 'Exact warranty, shipping and payment terms are confirmed in your written quotation.',
+  trust_5_t: 'Export documents',
+  trust_5_d: 'Commercial invoice and packing list with the shipment; Certificate of Origin (C/O): ask in RFQ — confirmed in the quotation.',
+  trust_5_p: 'Proforma invoice confirms the order · tracking details included',
+  trust_6_t: 'Inspection before shipment',
+  trust_6_d: 'Serial-specific inspection and function video of the exact unit on request — recorded during inspection, before it is packed and shipped.',
+  trust_6_p: 'Export packing · categories can be combined in one order',
+  trust_note: 'Price confirmed in written quotation — exact warranty, shipping and payment terms are confirmed in your written quotation.',
   cats_h2: '18 categories · 114 part numbers', cats_lead: 'Browse the range by category, or search by part number above.',
   cat_ex: 'e.g. {pn}', cats_foot: 'Counts from the 114-item catalog list. Click a category to filter the table.',
   catalog_k: 'Product Catalog 2026 (PDF)', catalog_d: '18 categories · 114 part numbers · prices on request',
@@ -1963,7 +2050,7 @@ es: {
   how_2_t: 'Envíe su solicitud', how_2_d: 'No necesita cuenta. Indique empresa, país y correo electrónico y envíe su lista.',
   how_3_t: 'Respuesta con precio y plazo', how_3_d: 'Le respondemos con precio, plazo de entrega y envío en un día hábil (hora de Corea).',
   trust_h2: 'Antes de pedir — los datos',
-  trust_lead: 'Términos clave de un vistazo — las condiciones finales se confirman en su cotización por escrito.',
+  trust_lead: 'Términos clave de un vistazo — precio a consultar: Price confirmed in written quotation.',
   trust_1_t: 'Compatibles con OEM, no de marca OEM',
   trust_1_d: 'Repuestos alternativos fabricados para endoscopios Olympus, PENTAX y Fujinon. Las marcas y los números de modelo se usan solo como referencia de compatibilidad.',
   trust_2_t: 'Estado y embalaje',
@@ -1971,7 +2058,13 @@ es: {
   trust_2_p: 'Embalaje de exportación · categorías combinables en un pedido',
   trust_3_t: 'Garantía', trust_3_d: 'El plazo y el alcance de la garantía se confirman en su cotización.',
   trust_4_t: 'Envío y condiciones', trust_4_d: 'DHL o FedEx cotizado a solicitud', trust_4_p: 'DDP, pedido mínimo y devoluciones confirmados en su cotización',
-  trust_note: 'Las condiciones exactas de garantía, envío y pago se confirman en su cotización por escrito.',
+  trust_5_t: 'Documentos de exportación',
+  trust_5_d: 'Factura comercial y lista de empaque con el envío; Certificado de Origen (C/O): pregunte en su RFQ — se confirma en la cotización.',
+  trust_5_p: 'La factura proforma confirma el pedido · número de seguimiento incluido',
+  trust_6_t: 'Inspección antes del envío',
+  trust_6_d: 'Video de inspección y funcionamiento por número de serie de la unidad exacta, disponible a solicitud — grabado durante la inspección, antes de embalar y enviar.',
+  trust_6_p: 'Embalaje de exportación · categorías combinables en un pedido',
+  trust_note: 'Precio bajo consulta — Price confirmed in written quotation. Las condiciones exactas de garantía, envío y pago se confirman en su cotización por escrito.',
   cats_h2: '18 categorías · 114 números de parte', cats_lead: 'Recorra la gama por categoría o busque por número de parte arriba.',
   cat_ex: 'p. ej. {pn}', cats_foot: 'Recuentos de la lista de catálogo de 114 ítems. Haga clic en una categoría para filtrar la tabla.',
   catalog_k: 'Catálogo de productos 2026 (PDF)', catalog_d: '18 categorías · 114 números de parte · precios bajo consulta',

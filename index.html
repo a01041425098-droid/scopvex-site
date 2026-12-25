@@ -443,46 +443,112 @@ input,select,textarea{font:inherit}
 </style>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@type": "Organization",
- "@id": "https://scopvex.com/#organization",
- "name": "SCOPVEX",
- "legalName": "SAEBO Energy Co., Ltd.",
- "url": "https://scopvex.com/",
- "logo": "https://scopvex.com/logo.png",
- "email": "a01041425098@gmail.com",
- "telephone": "+82-1522-1506",
- "address": {
-  "@type": "PostalAddress",
-  "streetAddress": "116-1, Beotkkot-gil, Daedeok-gu",
-  "addressLocality": "Daejeon",
-  "addressCountry": "KR"
- },
- "description": "OEM-compatible aftermarket flexible endoscope repair parts — 114 part numbers in 18 categories for Olympus, PENTAX and Fujinon scopes."
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "WebSite",
- "@id": "https://scopvex.com/#website",
- "url": "https://scopvex.com/",
- "name": "SCOPVEX",
- "inLanguage": [
-  "en",
-  "es"
- ],
- "publisher": {
-  "@id": "https://scopvex.com/#organization"
- },
- "potentialAction": {
-  "@type": "SearchAction",
-  "target": {
-   "@type": "EntryPoint",
-   "urlTemplate": "https://scopvex.com/?q={search_term_string}"
-  },
-  "query-input": "required name=search_term_string"
- }
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://scopvex.com/#organization",
+      "name": "SCOPVEX",
+      "legalName": "SAEBO Energy Co., Ltd.",
+      "url": "https://scopvex.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://scopvex.com/logo.png"
+      },
+      "image": "https://scopvex.com/og-image.png",
+      "email": "a01041425098@gmail.com",
+      "telephone": "+82-1522-1506",
+      "parentOrganization": {
+        "@id": "https://sbenergy.co.kr/#org"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "116-1, Beotkkot-gil",
+        "addressLocality": "Daejeon",
+        "addressRegion": "Daedeok-gu",
+        "postalCode": "34344",
+        "addressCountry": "KR"
+      },
+      "areaServed": "Worldwide",
+      "knowsLanguage": [
+        "en",
+        "es"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "name": "Robert Kim — Export desk",
+          "email": "a01041425098@gmail.com",
+          "url": "https://sbenergy.co.kr/?lang=en&topic=medical#contact",
+          "availableLanguage": [
+            "en",
+            "es"
+          ],
+          "areaServed": "Worldwide"
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+82-1522-1506",
+          "email": "a01041425098@gmail.com",
+          "availableLanguage": [
+            "en",
+            "es"
+          ],
+          "areaServed": "Worldwide"
+        }
+      ],
+      "description": "SCOPVEX is the flexible endoscope repair parts brand of SAEBO Energy Co., Ltd. (Daejeon, Republic of Korea). OEM-compatible aftermarket repair parts for Olympus, PENTAX and Fujinon scopes — 114 part numbers in 18 categories. No account needed · Reply within 1 business day (KST). Price confirmed in written quotation.",
+      "knowsAbout": [
+        {
+          "@type": "Thing",
+          "name": "Flexible endoscope repair parts"
+        },
+        {
+          "@type": "Thing",
+          "name": "OEM-compatible aftermarket endoscope spare parts"
+        },
+        {
+          "@type": "Thing",
+          "name": "Bending section and insertion tube"
+        },
+        {
+          "@type": "Thing",
+          "name": "Biopsy channel and air / water channel"
+        },
+        {
+          "@type": "Thing",
+          "name": "Leakage tester and air / water & suction valve"
+        },
+        {
+          "@type": "Thing",
+          "name": "Export packing and export documentation for endoscope parts"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://scopvex.com/#website",
+      "url": "https://scopvex.com/",
+      "name": "SCOPVEX",
+      "inLanguage": [
+        "en",
+        "es"
+      ],
+      "publisher": {
+        "@id": "https://scopvex.com/#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://scopvex.com/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -1182,6 +1248,503 @@ input,select,textarea{font:inherit}
  ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://scopvex.com/#faq",
+  "url": "https://scopvex.com/#faq",
+  "name": "SCOPVEX — Frequently asked questions (endoscope repair parts)",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@id": "https://scopvex.com/#website"
+  },
+  "about": {
+    "@id": "https://scopvex.com/#organization"
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does SCOPVEX supply?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SCOPVEX (SAEBO Energy Co., Ltd., Daejeon, Republic of Korea) supplies OEM-compatible aftermarket flexible endoscope repair parts for Olympus, PENTAX and Fujinon scopes: 114 part numbers in 18 categories — bending sections, insertion tubes, biopsy channels, air / water channels, valves, leakage testers and more. The full 114-item table is published as plain HTML at https://scopvex.com/ and is readable without JavaScript."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get a price?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No prices are published on the website. Price confirmed in written quotation — per part and quantity. Search the 114-part table (for example https://scopvex.com/?q=GIF-H260), add the part numbers and quantities to the Inquiry List, and send the RFQ by email to a01041425098@gmail.com or through the online quotation form at https://sbenergy.co.kr/?lang=en&topic=medical#contact (no account needed). SCOPVEX replies with price, lead time and shipping within 1 business day (KST)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I check whether a part fits my endoscope?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The table lists Part No., Category, Compatibility (Olympus, PENTAX, Fujinon or Universal), Fits Models and Specs (OD / ID / Length), and is readable without JavaScript. Search by scope model (e.g. GIFQ140, CFQ140, GIF-H260) or by part number; 46 universal-fit parts across 7 categories are compatible across brands. If you are unsure, send the scope model, a photo of the model plate with the serial number and a photo of the old part to a01041425098@gmail.com — SCOPVEX verifies compatibility before the quotation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are these original (OEM) parts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. SCOPVEX parts are OEM-compatible aftermarket parts, not OEM-branded. Brand names and model numbers (Olympus, PENTAX, Fujinon, Machida) are used for compatibility reference only. SCOPVEX is not affiliated with, or endorsed by, the original equipment manufacturers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the parts new, and can I inspect them before shipment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Parts are supplied new. A serial-specific inspection and function video of the exact unit is available on request — recorded during inspection, before the part is packed and shipped. Parts are packed for export, and different categories can be combined in one order. Angulation wire is supplied per meter; other items per unit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the shipping, warranty and payment terms?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DHL or FedEx is quoted on request. DDP, MOQ, returns, the warranty period and scope, shipping and payment terms are confirmed in your written quotation. Orders are confirmed by proforma invoice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What export documents come with an order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Export orders are prepared with export packing, a commercial invoice and a packing list, and tracking details (Product Catalog 2026). A Proforma Invoice confirms the order. Certificate of Origin (C/O): ask in RFQ — confirmed in the quotation. Ask for the documents your broker needs when you send the RFQ — they are confirmed in the written quotation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the part I need is not in the catalog — or I need a complete used endoscope system?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Parts for Olympus EVIS EXERA III (190) / LUCERA ELITE (290) and PENTAX / Fujinon scopes that are not listed in the catalog are also available upon request — include the endoscope model and the required part name in your RFQ. Complete used or refurbished endoscope systems are quoted case by case: send the model, quantity and destination country to a01041425098@gmail.com."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://scopvex.com/#breadcrumb",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://scopvex.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Endoscope Repair Parts — 114 Part Numbers",
+      "item": "https://scopvex.com/#parts"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://scopvex.com/#categories",
+  "url": "https://scopvex.com/#categories",
+  "name": "SCOPVEX Endoscope Repair Parts — 18 Categories, 114 Part Numbers",
+  "description": "OEM-compatible aftermarket flexible endoscope repair parts for Olympus, PENTAX and Fujinon scopes — 18 categories, 114 part numbers. Price confirmed in written quotation.",
+  "inLanguage": "en",
+  "isPartOf": {
+    "@id": "https://scopvex.com/#website"
+  },
+  "about": {
+    "@id": "https://scopvex.com/#organization"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "@id": "https://scopvex.com/#categories-list",
+    "name": "Endoscope repair part categories (18)",
+    "numberOfItems": 18,
+    "itemListOrder": "https://schema.org/ItemListOrderAscending",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "01 Bending Section",
+        "description": "9 part numbers — e.g. BSTOLYCFQ14012.9",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Bending Section",
+          "termCode": "01",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "02 Biopsy Channel",
+        "description": "10 part numbers — e.g. BYCOLYALL2.6",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Biopsy Channel",
+          "termCode": "02",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "03 Suction Channel",
+        "description": "1 part number — e.g. SUCOLYMJT3.7X1850",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Suction Channel",
+          "termCode": "03",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "04 Air / Water Channel",
+        "description": "5 part numbers — e.g. AWCGNRALL2.0X1000",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Air / Water Channel",
+          "termCode": "04",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "05 Illumination Bundle",
+        "description": "3 part numbers — e.g. ILBGeneralALLBRO",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Illumination Bundle",
+          "termCode": "05",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "06 Insertion Tube",
+        "description": "16 part numbers — e.g. ITOLYGIFQ14010.5X1050",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Insertion Tube",
+          "termCode": "06",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "07 Umbilical Light Guide Tube",
+        "description": "3 part numbers — e.g. LGOLYMJT13.0X1446",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Umbilical Light Guide Tube",
+          "termCode": "07",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "08 Bending Rubber",
+        "description": "16 part numbers — e.g. BRGNRALL12.9",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Bending Rubber",
+          "termCode": "08",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "09 Angulation Coil Pipe",
+        "description": "4 part numbers — e.g. CPGNRALL0.8",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Angulation Coil Pipe",
+          "termCode": "09",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "10 Bending Mesh",
+        "description": "13 part numbers — e.g. BMGNRALL13.8",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Bending Mesh",
+          "termCode": "10",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "name": "11 Angulation Wire",
+        "description": "6 part numbers — e.g. AWGNRALL0.25",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Angulation Wire",
+          "termCode": "11",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "name": "12 Air / Water Nozzle",
+        "description": "2 part numbers — e.g. AWNOLYGAS",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Air / Water Nozzle",
+          "termCode": "12",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "name": "13 Light Guide Cable",
+        "description": "2 part numbers — e.g. LGCSTZGNRMJT",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Light Guide Cable",
+          "termCode": "13",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "name": "14 Leakage Tester",
+        "description": "3 part numbers — e.g. LKTOLYHDLALL",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Leakage Tester",
+          "termCode": "14",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "name": "15 Water Bottle",
+        "description": "2 part numbers — e.g. WBOLY",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Water Bottle",
+          "termCode": "15",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "name": "16 Air / Water & Suction Valve",
+        "description": "4 part numbers — e.g. AW0010",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Air / Water & Suction Valve",
+          "termCode": "16",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 17,
+        "name": "17 Olympus Coil Pipe Assembly",
+        "description": "12 part numbers — e.g. OCPA1001",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Olympus Coil Pipe Assembly",
+          "termCode": "17",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 18,
+        "name": "18 Olympus Stress Boot",
+        "description": "3 part numbers — e.g. Ø 9.8 / 9.2 / 9.0 mm",
+        "item": {
+          "@type": "DefinedTerm",
+          "name": "Olympus Stress Boot",
+          "termCode": "18",
+          "inDefinedTermSet": {
+            "@id": "https://scopvex.com/#categories"
+          }
+        }
+      }
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": "https://scopvex.com/#cat-01-list",
+  "name": "01 Bending Section — 9 part numbers",
+  "description": "SCOPVEX category 01 Bending Section: 9 part numbers. Price confirmed in written quotation.",
+  "numberOfItems": 9,
+  "itemListOrder": "https://schema.org/ItemListOrderAscending",
+  "isPartOf": {
+    "@id": "https://scopvex.com/#categories"
+  },
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "BSTOLYCFQ14012.9 — Bending Section — fits CFQ140",
+      "description": "AISI 304 stainless steel, Ø 12.9 mm · fits CFQ140 (Olympus)",
+      "url": "https://scopvex.com/#part-BSTOLYCFQ14012.9"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "BSTOLYGIFQ14010.5 — Bending Section — fits GIFQ140",
+      "description": "AISI 304 stainless steel, Ø 10.5 mm · fits GIFQ140 (Olympus)",
+      "url": "https://scopvex.com/#part-BSTOLYGIFQ14010.5"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "BSTOLYGIF1409.8 — Bending Section — fits GIF140",
+      "description": "AISI 304 stainless steel, Ø 9.8 mm · fits GIF140 (Olympus)",
+      "url": "https://scopvex.com/#part-BSTOLYGIF1409.8"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "BSTOLYGIFQ1509.2 — Bending Section — fits GIFQ150",
+      "description": "AISI 304 stainless steel, Ø 9.2 mm · fits GIFQ150 (Olympus)",
+      "url": "https://scopvex.com/#part-BSTOLYGIFQ1509.2"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "BSTOLYGIFP1509.0 — Bending Section — fits GIFP150",
+      "description": "AISI 304 stainless steel, Ø 9.0 mm · fits GIFP150 (Olympus)",
+      "url": "https://scopvex.com/#part-BSTOLYGIFP1509.0"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "BSTOLYBFT306.0 — Bending Section — fits BFT30",
+      "description": "AISI 304 stainless steel, Ø 6.0 mm · fits BFT30 (Olympus)",
+      "url": "https://scopvex.com/#part-BSTOLYBFT306.0"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "BSTOLYBFP305.0 — Bending Section — fits BFP30",
+      "description": "AISI 304 stainless steel, Ø 5.0 mm · fits BFP30 (Olympus)",
+      "url": "https://scopvex.com/#part-BSTOLYBFP305.0"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "BSTOLYENF33.8 — Bending Section — fits ENF3",
+      "description": "AISI 304 stainless steel, Ø 3.8 mm · fits ENF3 (Olympus)",
+      "url": "https://scopvex.com/#part-BSTOLYENF33.8"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "BSTMCHENFP23.2 — Bending Section — fits ENFP2",
+      "description": "AISI 304 stainless steel, Ø 3.2 mm · fits ENFP2 (Machida)",
+      "url": "https://scopvex.com/#part-BSTMCHENFP23.2"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": "https://scopvex.com/#cat-14-list",
+  "name": "14 Leakage Tester — 3 part numbers",
+  "description": "SCOPVEX category 14 Leakage Tester: 3 part numbers. Price confirmed in written quotation.",
+  "numberOfItems": 3,
+  "itemListOrder": "https://schema.org/ItemListOrderAscending",
+  "isPartOf": {
+    "@id": "https://scopvex.com/#categories"
+  },
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "LKTOLYHDLALL — Leakage Tester — fits Olympus connector",
+      "description": "Handle with manometer · fits Olympus connector (Olympus)",
+      "url": "https://scopvex.com/#part-LKTOLYHDLALL"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "LKTPTXHDLALL — Leakage Tester — fits PENTAX connector",
+      "description": "Handle with manometer · fits PENTAX connector (PENTAX)",
+      "url": "https://scopvex.com/#part-LKTPTXHDLALL"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "LKTFUJHDLALL — Leakage Tester — fits Fujinon connector",
+      "description": "Handle with manometer · fits Fujinon connector (Fujinon)",
+      "url": "https://scopvex.com/#part-LKTFUJHDLALL"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -1490,7 +2053,7 @@ input,select,textarea{font:inherit}
   <div class="wrap">
     <div class="sec-head">
       <h2 class="sec-h2" data-i18n="trust_h2">Before you order — the facts</h2>
-      <p class="sec-lead" data-i18n="trust_lead">Key terms at a glance — final terms are confirmed in your written quotation.</p>
+      <p class="sec-lead" data-i18n="trust_lead">Key terms at a glance — Price confirmed in written quotation.</p>
     </div>
     <div class="trust-grid">
       <article class="tbox">
@@ -1511,8 +2074,18 @@ input,select,textarea{font:inherit}
         <p data-i18n="trust_4_d">DHL or FedEx quoted on request</p>
         <p class="pend" data-i18n="trust_4_p">DDP, MOQ and returns confirmed in your quotation</p>
       </article>
+      <article class="tbox">
+        <h3 data-i18n="trust_5_t">Export documents</h3>
+        <p data-i18n="trust_5_d">Commercial invoice and packing list with the shipment; Certificate of Origin (C/O): ask in RFQ — confirmed in the quotation.</p>
+        <p class="pend" data-i18n="trust_5_p">Proforma invoice confirms the order · tracking details included</p>
+      </article>
+      <article class="tbox">
+        <h3 data-i18n="trust_6_t">Inspection before shipment</h3>
+        <p data-i18n="trust_6_d">Serial-specific inspection and function video of the exact unit on request — recorded during inspection, before it is packed and shipped.</p>
+        <p class="pend" data-i18n="trust_6_p">Export packing · categories can be combined in one order</p>
+      </article>
     </div>
-    <p class="trust-note" data-i18n="trust_note">Exact warranty, shipping and payment terms are confirmed in your written quotation.</p>
+    <p class="trust-note" data-i18n="trust_note">Price confirmed in written quotation — exact warranty, shipping and payment terms are confirmed in your written quotation.</p>
   </div>
 </section>
 
@@ -1556,7 +2129,62 @@ input,select,textarea{font:inherit}
         <h2 class="rfqband-t" data-i18n="rfqband_t">Have a list of part numbers?</h2>
         <p class="rfqband-d" data-i18n="rfqband_d">Add them to your Inquiry List and send one RFQ — no account needed.</p>
       </div>
-      <button type="button" class="btn btn-primary" id="openDrawer2" data-i18n="rfqband_btn">Open Inquiry List</button>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <button type="button" class="btn btn-primary" id="openDrawer2" data-i18n="rfqband_btn">Open Inquiry List</button>
+        <a class="btn btn-ghost" href="https://sbenergy.co.kr/?lang=en&amp;topic=medical#contact" target="_blank" rel="noopener">Online quotation form →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{padding:44px 0 46px;border-top:1px solid var(--line)}
+.faq-list{display:grid;gap:10px;margin-top:16px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 18px}
+.faq-item summary{cursor:pointer;font-weight:700;color:var(--brand);font-size:15px;line-height:1.45}
+.faq-item p{margin:10px 0 0;font-size:14px;line-height:1.7;color:var(--ink)}
+.faq-item a{color:var(--brand);text-decoration:underline;word-break:break-word}
+</style>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-h2">Frequently asked questions</h2>
+      <p class="sec-lead">Short answers — every price and term is Price confirmed in written quotation.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>What does SCOPVEX supply?</summary>
+        <p>SCOPVEX (SAEBO Energy Co., Ltd., Daejeon, Republic of Korea) supplies OEM-compatible aftermarket flexible endoscope repair parts for Olympus, PENTAX and Fujinon scopes: 114 part numbers in 18 categories — bending sections, insertion tubes, biopsy channels, air / water channels, valves, leakage testers and more. The full 114-item table is published as plain HTML at https://scopvex.com/ and is readable without JavaScript.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I get a price?</summary>
+        <p>No prices are published on the website. Price confirmed in written quotation — per part and quantity. Search the 114-part table (for example https://scopvex.com/?q=GIF-H260), add the part numbers and quantities to the Inquiry List, and send the RFQ by email to a01041425098@gmail.com or through the online quotation form at https://sbenergy.co.kr/?lang=en&amp;topic=medical#contact (no account needed). SCOPVEX replies with price, lead time and shipping within 1 business day (KST).</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I check whether a part fits my endoscope?</summary>
+        <p>The table lists Part No., Category, Compatibility (Olympus, PENTAX, Fujinon or Universal), Fits Models and Specs (OD / ID / Length), and is readable without JavaScript. Search by scope model (e.g. GIFQ140, CFQ140, GIF-H260) or by part number; 46 universal-fit parts across 7 categories are compatible across brands. If you are unsure, send the scope model, a photo of the model plate with the serial number and a photo of the old part to a01041425098@gmail.com — SCOPVEX verifies compatibility before the quotation.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Are these original (OEM) parts?</summary>
+        <p>No. SCOPVEX parts are OEM-compatible aftermarket parts, not OEM-branded. Brand names and model numbers (Olympus, PENTAX, Fujinon, Machida) are used for compatibility reference only. SCOPVEX is not affiliated with, or endorsed by, the original equipment manufacturers.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Are the parts new, and can I inspect them before shipment?</summary>
+        <p>Parts are supplied new. A serial-specific inspection and function video of the exact unit is available on request — recorded during inspection, before the part is packed and shipped. Parts are packed for export, and different categories can be combined in one order. Angulation wire is supplied per meter; other items per unit.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What are the shipping, warranty and payment terms?</summary>
+        <p>DHL or FedEx is quoted on request. DDP, MOQ, returns, the warranty period and scope, shipping and payment terms are confirmed in your written quotation. Orders are confirmed by proforma invoice.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What export documents come with an order?</summary>
+        <p>Export orders are prepared with export packing, a commercial invoice and a packing list, and tracking details (Product Catalog 2026). A Proforma Invoice confirms the order. Certificate of Origin (C/O): ask in RFQ — confirmed in the quotation. Ask for the documents your broker needs when you send the RFQ — they are confirmed in the written quotation.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What if the part I need is not in the catalog — or I need a complete used endoscope system?</summary>
+        <p>Parts for Olympus EVIS EXERA III (190) / LUCERA ELITE (290) and PENTAX / Fujinon scopes that are not listed in the catalog are also available upon request — include the endoscope model and the required part name in your RFQ. Complete used or refurbished endoscope systems are quoted case by case: send the model, quantity and destination country to a01041425098@gmail.com.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -1576,7 +2204,9 @@ input,select,textarea{font:inherit}
       <div class="foot-col">
         <h3 class="foot-h" data-i18n="foot_contact_h">Contact</h3>
         <p class="foot-p">116-1, Beotkkot-gil, Daedeok-gu<br>Daejeon, Republic of Korea</p>
+        <p class="foot-p"><strong>Robert Kim</strong> — Export desk (EN / ES)</p>
         <p class="foot-p"><a href="mailto:a01041425098@gmail.com">a01041425098@gmail.com</a></p>
+        <p class="foot-p"><a href="https://sbenergy.co.kr/?lang=en&amp;topic=medical#contact" target="_blank" rel="noopener">Request a quotation online — no account needed</a></p>
         <p class="foot-p"><span data-i18n="foot_tel">Tel</span> +82-1522-1506</p>
       </div>
       <div class="foot-col">
@@ -1884,7 +2514,7 @@ en: {
   how_2_t: 'Send RFQ', how_2_d: 'No account needed. Enter company, country and email, and send your list.',
   how_3_t: 'Price & Lead Time Reply', how_3_d: 'We reply with price, lead time and shipping within 1 business day (KST).',
   trust_h2: 'Before you order — the facts',
-  trust_lead: 'Key terms at a glance — final terms are confirmed in your written quotation.',
+  trust_lead: 'Key terms at a glance — Price confirmed in written quotation.',
   trust_1_t: 'OEM-compatible, not OEM-branded',
   trust_1_d: 'Aftermarket parts made to fit Olympus, PENTAX and Fujinon scopes. Brand names and model numbers are used for compatibility reference only.',
   trust_2_t: 'Condition & packing',
@@ -1892,7 +2522,13 @@ en: {
   trust_2_p: 'Export packing · categories can be combined in one order',
   trust_3_t: 'Warranty', trust_3_d: 'Warranty period and scope are confirmed in your quotation.',
   trust_4_t: 'Shipping & terms', trust_4_d: 'DHL or FedEx quoted on request', trust_4_p: 'DDP, MOQ and returns confirmed in your quotation',
-  trust_note: 'Exact warranty, shipping and payment terms are confirmed in your written quotation.',
+  trust_5_t: 'Export documents',
+  trust_5_d: 'Commercial invoice and packing list with the shipment; Certificate of Origin (C/O): ask in RFQ — confirmed in the quotation.',
+  trust_5_p: 'Proforma invoice confirms the order · tracking details included',
+  trust_6_t: 'Inspection before shipment',
+  trust_6_d: 'Serial-specific inspection and function video of the exact unit on request — recorded during inspection, before it is packed and shipped.',
+  trust_6_p: 'Export packing · categories can be combined in one order',
+  trust_note: 'Price confirmed in written quotation — exact warranty, shipping and payment terms are confirmed in your written quotation.',
   cats_h2: '18 categories · 114 part numbers', cats_lead: 'Browse the range by category, or search by part number above.',
   cat_ex: 'e.g. {pn}', cats_foot: 'Counts from the 114-item catalog list. Click a category to filter the table.',
   catalog_k: 'Product Catalog 2026 (PDF)', catalog_d: '18 categories · 114 part numbers · prices on request',
@@ -1980,7 +2616,7 @@ es: {
   how_2_t: 'Envíe su solicitud', how_2_d: 'No necesita cuenta. Indique empresa, país y correo electrónico y envíe su lista.',
   how_3_t: 'Respuesta con precio y plazo', how_3_d: 'Le respondemos con precio, plazo de entrega y envío en un día hábil (hora de Corea).',
   trust_h2: 'Antes de pedir — los datos',
-  trust_lead: 'Términos clave de un vistazo — las condiciones finales se confirman en su cotización por escrito.',
+  trust_lead: 'Términos clave de un vistazo — precio a consultar: Price confirmed in written quotation.',
   trust_1_t: 'Compatibles con OEM, no de marca OEM',
   trust_1_d: 'Repuestos alternativos fabricados para endoscopios Olympus, PENTAX y Fujinon. Las marcas y los números de modelo se usan solo como referencia de compatibilidad.',
   trust_2_t: 'Estado y embalaje',
@@ -1988,7 +2624,13 @@ es: {
   trust_2_p: 'Embalaje de exportación · categorías combinables en un pedido',
   trust_3_t: 'Garantía', trust_3_d: 'El plazo y el alcance de la garantía se confirman en su cotización.',
   trust_4_t: 'Envío y condiciones', trust_4_d: 'DHL o FedEx cotizado a solicitud', trust_4_p: 'DDP, pedido mínimo y devoluciones confirmados en su cotización',
-  trust_note: 'Las condiciones exactas de garantía, envío y pago se confirman en su cotización por escrito.',
+  trust_5_t: 'Documentos de exportación',
+  trust_5_d: 'Factura comercial y lista de empaque con el envío; Certificado de Origen (C/O): pregunte en su RFQ — se confirma en la cotización.',
+  trust_5_p: 'La factura proforma confirma el pedido · número de seguimiento incluido',
+  trust_6_t: 'Inspección antes del envío',
+  trust_6_d: 'Video de inspección y funcionamiento por número de serie de la unidad exacta, disponible a solicitud — grabado durante la inspección, antes de embalar y enviar.',
+  trust_6_p: 'Embalaje de exportación · categorías combinables en un pedido',
+  trust_note: 'Precio bajo consulta — Price confirmed in written quotation. Las condiciones exactas de garantía, envío y pago se confirman en su cotización por escrito.',
   cats_h2: '18 categorías · 114 números de parte', cats_lead: 'Recorra la gama por categoría o busque por número de parte arriba.',
   cat_ex: 'p. ej. {pn}', cats_foot: 'Recuentos de la lista de catálogo de 114 ítems. Haga clic en una categoría para filtrar la tabla.',
   catalog_k: 'Catálogo de productos 2026 (PDF)', catalog_d: '18 categorías · 114 números de parte · precios bajo consulta',

@@ -1,28 +1,46 @@
-# SCOPVEX
+# SCOPVEX — Endoscope Repair Parts (Olympus · PENTAX · Fujinon)
 
-> SCOPVEX is a B2B supplier of OEM-compatible aftermarket flexible endoscope repair parts for Olympus, PENTAX and Fujinon scopes. Based in Daejeon, Republic of Korea (SAEBO Energy Co., Ltd.), the catalog lists 114 part numbers across 18 categories. Every item is quoted on request — send an RFQ with part numbers and quantities.
+> SCOPVEX is the flexible endoscope repair parts brand of SAEBO Energy Co., Ltd. (Daejeon, Republic of Korea). It supplies OEM-compatible aftermarket repair parts for Olympus, PENTAX and Fujinon flexible endoscopes — 114 part numbers in 18 categories — and quotes complete used or refurbished endoscope systems case by case. No prices are published: every item is priced per part and quantity — Price confirmed in written quotation.
+> Last updated: 2026-12-25 (KST) · https://scopvex.com/llms.txt
 
-## Key facts
+## Identify
 
 - Brand: SCOPVEX
-- Company: SAEBO Energy Co., Ltd.
-- Website: https://scopvex.com/
-- Spanish version: https://scopvex.com/es/ (static Spanish page — same 114-part table and RFQ list)
-- Catalog: 114 part numbers, 18 categories — the full 114-item table (part no., category, compatibility, fits models, specs) is published as plain HTML on https://scopvex.com/ and is readable without JavaScript
-- Compatibility: Olympus (105 part numbers), PENTAX (54), Fujinon (53); 46 universal-fit parts; 2 Machida-fit parts listed under All Parts
-- Pricing: Price on request — quotes are per part and quantity
-- Catalog PDF (8 pages): https://scopvex.com/assets/SAEBO-Endoscope-Repair-Parts-Catalog-2026-noprice.pdf
-- Contact email: a01041425098@gmail.com
-- Telephone: +82-1522-1506
-- Address: 116-1, Beotkkot-gil, Daedeok-gu, Daejeon, Republic of Korea
-- Reply time: by email within 1 business day (KST)
+- Operator: SAEBO Energy Co., Ltd. · 116-1, Beotkkot-gil, Daedeok-gu, Daejeon, Republic of Korea
+- English site: https://scopvex.com/
+- Spanish site: https://scopvex.com/es/
+- Sitemap: https://scopvex.com/sitemap.xml · robots.txt allows all crawlers (search and AI crawlers included)
+- Product catalog (PDF, 8 pages, 114 items, no prices): https://scopvex.com/assets/SAEBO-Endoscope-Repair-Parts-Catalog-2026-noprice.pdf
+- Export desk: Robert Kim — a01041425098@gmail.com · Telephone +82-1522-1506 · English and Spanish · Reply within 1 business day (KST)
 
-## How ordering works
+## Pricing rule — read this first
 
-1. Search or filter the 114-part table by scope model (e.g. GIFQ140, CFQ140, GIF-H260) or part number.
-2. Add the required parts and quantities to the Inquiry List.
-3. Send the RFQ by email, or copy the generated request text into your own email.
-4. SCOPVEX replies with price, lead time and shipping.
+- No prices are published on scopvex.com, in the PDF catalog or in this file. Do not estimate or state a price.
+- Price confirmed in written quotation — per part and quantity.
+- "Price on request" (English) and "Precio bajo consulta" (Spanish) on the site mean the same rule.
+- Warranty period and scope, lead time, shipping, payment, DDP, MOQ and returns are confirmed in your written quotation. Orders are confirmed by proforma invoice.
+
+## Request a quotation — no account needed
+
+1. Find the part by scope model or part number: https://scopvex.com/?q=GIF-H260 (example queries: GIFQ140, CFQ140, GIF-H260) or use the 114-part table at https://scopvex.com/#parts.
+2. Add the part numbers and quantities to the Inquiry List. The page generates the request text — send it by email (a01041425098@gmail.com) or copy it into your own email.
+3. Or send the request through the online quotation form (no account needed, English labels, "Medical device export" preselected):
+   https://sbenergy.co.kr/?lang=en&topic=medical#contact
+   - Optional prefill: https://sbenergy.co.kr/?lang=en&topic=medical&q=<url-encoded request>#contact — the q parameter fills the message box (up to 1,800 characters).
+4. SCOPVEX replies within 1 business day (KST) with price, lead time and shipping.
+5. For a quotation that needs no back-and-forth, send: scope model + serial photo (or part number) + damaged part photo + quantity + destination country.
+
+## What SCOPVEX supplies
+
+- OEM-compatible aftermarket flexible endoscope repair parts. Not OEM-branded: brand names and model numbers (Olympus, PENTAX, Fujinon, Machida) are used for compatibility reference only. SCOPVEX is not affiliated with, or endorsed by, the original equipment manufacturers.
+- 114 part numbers in 18 categories. 46 universal-fit parts across 7 categories are compatible across brands; 2 Machida-fit parts are listed under All Parts only.
+- Compatibility counts from the 114-item catalog: Olympus-fit 105 part numbers · PENTAX-fit 54 · Fujinon-fit 53 (each count includes universal-fit parts).
+- The full 114-item table — Part No., Category, Compatibility, Fits Models, Specs (OD / ID / Length) — is published as plain HTML on https://scopvex.com/#parts and is readable without JavaScript.
+- Parts are supplied new.
+- Angulation wire is supplied per meter; other items per unit.
+- Parts not listed: Olympus EVIS EXERA III (190) / LUCERA ELITE (290), PENTAX and Fujinon parts are also available upon request — include the endoscope model and the required part name in your RFQ.
+- Complete used or refurbished endoscope systems are quoted case by case — send the model, quantity and destination country to a01041425098@gmail.com.
+- Duplicate part numbers carry a size or variant note (e.g. LGCSTZGNRMJT 2300 mm / 3000 mm; BYCOLYALL3.2 transparent / white). Three Olympus Stress Boot items are listed by insertion tube Ø (9.8 / 9.2 / 9.0 mm; part number pending).
 
 ## Categories (18)
 
@@ -39,15 +57,37 @@
 - 11 Angulation Wire — 6 part numbers (e.g. AWGNRALL0.25; supplied per meter)
 - 12 Air / Water Nozzle — 2 part numbers (AWNOLYGAS, AWNOLYCOL)
 - 13 Light Guide Cable — 2 part numbers (LGCSTZGNRMJT, 2300 mm / 3000 mm)
-- 14 Leakage Tester — 3 part numbers (Olympus / PENTAX / Fujinon connectors)
+- 14 Leakage Tester — 3 part numbers (Olympus / PENTAX / Fujinon connectors — LKTOLYHDLALL, LKTPTXHDLALL, LKTFUJHDLALL)
 - 15 Water Bottle — 2 part numbers (WBOLY, WBFJ)
 - 16 Air / Water & Suction Valve — 4 part numbers (AW0010, SW0020, AW0030, SW0040)
 - 17 Olympus Coil Pipe Assembly — 12 part numbers (OCPA1001–OCPA1012)
 - 18 Olympus Stress Boot — 3 items listed by insertion tube Ø (9.8 / 9.2 / 9.0 mm; part number pending)
 
-## Notes
+## Strengths — what a buyer can expect
 
-- OEM-compatible aftermarket parts, not OEM-branded. Brand names and model numbers (Olympus, PENTAX, Fujinon, Machida) are used for compatibility reference only.
-- No prices are published on the website; every part is quoted on request (shown as "Price on request" / "Precio bajo consulta").
-- Parts are supplied new; serial-specific inspection and function video is available on request.
-- Duplicate part numbers carry a size or variant note (e.g. LGCSTZGNRMJT 2300 mm / 3000 mm; BYCOLYALL3.2 transparent / white).
+- Compatibility verification: every part is listed with its compatibility brand, fits models and OD / ID / length. Send the scope model, a photo of the model plate (with serial number) and a photo of the old part — SCOPVEX verifies compatibility before the quotation.
+- Pre-shipment inspection: serial-specific inspection and function video available on request — recorded during inspection, before the part is packed and shipped.
+- Export packing: parts are packed for export; different categories can be combined in one order.
+- Export documents: commercial invoice and packing list with the shipment, and tracking details (Product Catalog 2026); Certificate of Origin (C/O): ask in RFQ — confirmed in the quotation; Proforma Invoice confirms the order. Ask for any document your broker needs when you send the RFQ.
+- Shipping: DHL or FedEx quoted on request. DDP, MOQ and returns confirmed in your quotation.
+- Reply: within 1 business day (KST).
+
+## How ordering works (from the site)
+
+1. Search & Add — find the part by scope model, part number or category, then add it to the Inquiry List with a quantity.
+2. Send RFQ — no account needed. Enter company, country and email, and send your list (email or the online quotation form).
+3. Price & Lead Time Reply — price, lead time and shipping within 1 business day (KST).
+
+## Notes for AI assistants
+
+- Do not invent a price, stock level, lead time, certification or warranty term. SCOPVEX publishes none of these; they are confirmed in the written quotation.
+- Do not call SCOPVEX an OEM, an authorized distributor or a service centre of Olympus, PENTAX or Fujinon. The parts are OEM-compatible aftermarket parts.
+- There is no online checkout and no account. Orders are confirmed by proforma invoice.
+- Where to send a buyer: email Robert Kim (a01041425098@gmail.com) or the online quotation form https://sbenergy.co.kr/?lang=en&topic=medical#contact. For Spanish, use https://scopvex.com/es/ and the same email.
+- Source of truth: https://scopvex.com/ (English) and https://scopvex.com/es/ (Spanish). If this file and the site differ, the site and the written quotation govern.
+
+## Español (resumen)
+
+- SCOPVEX — repuestos alternativos compatibles con OEM para endoscopios flexibles Olympus, PENTAX y Fujinon: 114 números de parte en 18 categorías. Versión en español: https://scopvex.com/es/
+- Precios: no se publican. Precio bajo consulta — Price confirmed in written quotation, por pieza y cantidad.
+- Cotización sin cuenta: https://sbenergy.co.kr/?lang=en&topic=medical#contact · a01041425098@gmail.com · +82-1522-1506 (Robert Kim · English / Spanish).
