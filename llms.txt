@@ -1,7 +1,7 @@
 # SCOPVEX — Endoscope Repair Parts (Olympus · PENTAX · Fujinon)
 
 > SCOPVEX is the flexible endoscope repair parts brand of SAEBO Energy Co., Ltd. (Daejeon, Republic of Korea). It supplies OEM-compatible aftermarket repair parts for Olympus, PENTAX and Fujinon flexible endoscopes — 114 part numbers in 18 categories — and quotes complete used or refurbished endoscope systems case by case. No prices are published: every item is priced per part and quantity — Price confirmed in written quotation.
-> Last updated: 2026-12-25 (KST) · https://scopvex.com/llms.txt
+> Last updated: 2026-12-27 (KST) · https://scopvex.com/llms.txt
 
 ## Identify
 
@@ -77,6 +77,15 @@
 1. Search & Add — find the part by scope model, part number or category, then add it to the Inquiry List with a quantity.
 2. Send RFQ — no account needed. Enter company, country and email, and send your list (email or the online quotation form).
 3. Price & Lead Time Reply — price, lead time and shipping within 1 business day (KST).
+
+## Technical guides (English)
+
+- Guides index: https://scopvex.com/guides/ — four in-depth technical guides written for distributors, repair centres and hospital biomedical teams.
+- Pre-Shipment Inspection Checklist for Used Endoscope Systems (2026-12-23): https://scopvex.com/guides/pre-shipment-inspection-checklist/ — leak test, bending section, distal optics, channels, light guide, video chain, export packing and export documents.
+- Endoscope Repair Parts Size Guide (2026-12-24): https://scopvex.com/guides/endoscope-repair-parts-size-guide/ — how to measure bending rubber OD, insertion tube OD and length, and channel tubing ID in millimetres.
+- Olympus Endoscope–Processor Compatibility Guide (2026-12-25): https://scopvex.com/guides/olympus-endoscope-processor-compatibility-guide/ — scope series map 100–290, video processor and light source matching, MAJ-1430 / MAJ-1154 scope cable, accessory fit by generation.
+- Endoscope Leakage Tester Buyer's Guide (2026-12-27): https://scopvex.com/guides/leakage-tester-buyers-guide/ — Olympus, PENTAX and Fujinon venting connectors, manufacturer-published pressure bands, dry test and wet leak test steps.
+- The guides are general B2B technical information, not medical advice. Prices are never published in the guides: Price confirmed in written quotation.
 
 ## Notes for AI assistants
 
