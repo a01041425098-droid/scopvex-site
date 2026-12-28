@@ -25,9 +25,14 @@
   </url>
   <url>
     <loc>https://scopvex.com/guides/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/guides/olympus-valve-nozzle-guide/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://scopvex.com/guides/leakage-tester-buyers-guide/</loc>
