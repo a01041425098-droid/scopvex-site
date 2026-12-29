@@ -1,7 +1,7 @@
 # SCOPVEX — Endoscope Repair Parts (Olympus · PENTAX · Fujinon)
 
-> SCOPVEX is the flexible endoscope repair parts brand of SAEBO Energy Co., Ltd. (Daejeon, Republic of Korea). It supplies OEM-compatible aftermarket repair parts for Olympus, PENTAX and Fujinon flexible endoscopes — 114 part numbers in 18 categories — and quotes complete used or refurbished endoscope systems case by case. No prices are published: every item is priced per part and quantity — Price confirmed in written quotation.
-> Last updated: 2026-12-29 (KST) · https://scopvex.com/llms.txt
+> SCOPVEX is the flexible endoscope repair parts brand of SAEBO Energy Co., Ltd. (Daejeon, Republic of Korea). It supplies OEM-compatible aftermarket repair parts for Olympus, PENTAX and Fujinon flexible endoscopes — 144 part numbers in 23 categories — and quotes complete used or refurbished endoscope systems case by case. No prices are published: every item is priced per part and quantity — Price confirmed in written quotation.
+> Last updated: 2026-12-30 (KST) · https://scopvex.com/llms.txt
 
 ## Identify
 
@@ -22,7 +22,7 @@
 
 ## Request a quotation — no account needed
 
-1. Find the part by scope model or part number: https://scopvex.com/?q=GIF-H260 (example queries: GIFQ140, CFQ140, GIF-H260) or use the 114-part table at https://scopvex.com/#parts.
+1. Find the part by scope model or part number: https://scopvex.com/?q=GIF-H260 (example queries: GIFQ140, CFQ140, GIF-H260) or use the 144-part table at https://scopvex.com/#parts.
 2. Add the part numbers and quantities to the Inquiry List. The page generates the request text — send it by email (a01041425098@gmail.com) or copy it into your own email.
 3. Or send the request through the online quotation form (no account needed, English labels, "Medical device export" preselected):
    https://sbenergy.co.kr/?lang=en&topic=medical#contact
@@ -30,19 +30,31 @@
 4. SCOPVEX replies within 1 business day (KST) with price, lead time and shipping.
 5. For a quotation that needs no back-and-forth, send: scope model + serial photo (or part number) + damaged part photo + quantity + destination country.
 
+## New parts — December 2026 (30 items, categories 19–23)
+
+- New parts index (30 items with representative images): https://scopvex.com/parts/
+- 30 new OEM-compatible aftermarket part numbers in five new categories (19–23), each with its own detail page: https://scopvex.com/parts/{slug}.html
+- Every item is Price on request — no prices are published on the detail pages either.
+- Images on the new part pages are representative reference images — the actual part photo/video is confirmed before shipment.
+- 19 Light Source & Processor Parts (5): SVP-XL300 300W xenon lamp MD-631/MAJ-1817 · SVP-CLV190-IG CLV-190 lamp ignition assembly · SVP-CLV190-CN CLV-190 system board connector plug · SVP-CV190-MB CV-190 system board/mainboard · SVP-CV190-SK CV-190 connector socket
+- 20 PENTAX & Fujinon Parts (7): SVP-PTX-BS10 PENTAX i10/i7000 bending section · SVP-PTX-BR10 PENTAX i10 bending rubber · SVP-FJN-BS700 Fujinon 600/700 bending section · SVP-PTX-VS90 PENTAX valve set OF-B188/OF-B120/OF-B190 · SVP-FJN-VS700 Fujinon valve set AW-603/SB-605 · SVP-PTX-WB PENTAX water bottle OS-H5/OS-H4 · SVP-PTX-IT3890 PENTAX i10 insertion tube EC-3890Li/Fi
+- 21 Repair Tools & Test Equipment (7): SVP-ALT350 automatic leak tester · SVP-LGT-TEST light guide transmission tester · SVP-RTK-4C repair tool kit (4 cases) · SVP-VAC-BR bending rubber vacuum pump tool kit · SVP-UV-NOA61 UV-cure optical adhesive · SVP-EPX-KIT repair epoxy & RTV silicone kit · SVP-COIL-SEP coil pipe ring separator & jig tools
+- 22 Consumables & Bulk Parts (6): SVP-MB358-10 semi-disposable biopsy valve MB-358 (10-pack) · SVP-CCOVER C-cover distal end cap · SVP-ORING-KIT O-ring & seal kit · SVP-SOAK-CAP soaking cap MH-553/MAJ-639 · SVP-DISP-VALVE disposable valve set bulk 100–10,000 pcs · SVP-PTX-BOOT PENTAX stress boot
+- 23 Rigid & Veterinary Scope Parts (5): SVP-RIGID-LC4 rigid endoscope fiber-optic light cable Ø4 mm · SVP-LPA light post adapter Storz ↔ Olympus/Stryker/ACMI · SVP-CMNT-ZOOM C-mount endocoupler 18–35 mm zoom · SVP-VET-IT35 veterinary 3.5 m insertion tube · SVP-VET-3P veterinary 3.5 m scope parts
+
 ## What SCOPVEX supplies
 
 - OEM-compatible aftermarket flexible endoscope repair parts. Not OEM-branded: brand names and model numbers (Olympus, PENTAX, Fujinon, Machida) are used for compatibility reference only. SCOPVEX is not affiliated with, or endorsed by, the original equipment manufacturers.
-- 114 part numbers in 18 categories. 46 universal-fit parts across 7 categories are compatible across brands; 2 Machida-fit parts are listed under All Parts only.
-- Compatibility counts from the 114-item catalog: Olympus-fit 105 part numbers · PENTAX-fit 54 · Fujinon-fit 53 (each count includes universal-fit parts).
-- The full 114-item table — Part No., Category, Compatibility, Fits Models, Specs (OD / ID / Length) — is published as plain HTML on https://scopvex.com/#parts and is readable without JavaScript.
+- 144 part numbers in 23 categories. 57 universal-fit parts across 9 categories are compatible across brands; 2 Machida-fit parts are listed under All Parts only.
+- Compatibility counts from the 144-item catalog: Olympus-fit 127 part numbers · PENTAX-fit 74 · Fujinon-fit 67 (each count includes universal-fit parts).
+- The full 144-item table — Part No., Category, Compatibility, Fits Models, Specs (OD / ID / Length) — is published as plain HTML on https://scopvex.com/#parts and is readable without JavaScript. The 30 new items (categories 19–23) also have individual detail pages at https://scopvex.com/parts/{slug}.html with a representative image, specification table, compatibility notes and FAQ.
 - Parts are supplied new.
 - Angulation wire is supplied per meter; other items per unit.
 - Parts not listed: Olympus EVIS EXERA III (190) / LUCERA ELITE (290), PENTAX and Fujinon parts are also available upon request — include the endoscope model and the required part name in your RFQ.
 - Complete used or refurbished endoscope systems are quoted case by case — send the model, quantity and destination country to a01041425098@gmail.com.
 - Duplicate part numbers carry a size or variant note (e.g. LGCSTZGNRMJT 2300 mm / 3000 mm; BYCOLYALL3.2 transparent / white). Three Olympus Stress Boot items are listed by insertion tube Ø (9.8 / 9.2 / 9.0 mm; part number pending).
 
-## Categories (18)
+## Categories (23)
 
 - 01 Bending Section — 9 part numbers (e.g. BSTOLYCFQ14012.9)
 - 02 Biopsy Channel — 10 part numbers (e.g. BYCOLYALL2.6)
@@ -62,6 +74,11 @@
 - 16 Air / Water & Suction Valve — 4 part numbers (AW0010, SW0020, AW0030, SW0040)
 - 17 Olympus Coil Pipe Assembly — 12 part numbers (OCPA1001–OCPA1012)
 - 18 Olympus Stress Boot — 3 items listed by insertion tube Ø (9.8 / 9.2 / 9.0 mm; part number pending)
+- 19 Light Source & Processor Parts — 5 part numbers (e.g. SVP-XL300) — Olympus 190/290 light source and processor parts: 300W xenon lamp (MD-631 / MAJ-1817), CLV-190 ignition assembly and connector plug, CV-190 mainboard and connector socket
+- 20 PENTAX & Fujinon Parts — 7 part numbers (e.g. SVP-PTX-BS10) — PENTAX i10/i7000 and Fujinon 600/700 bending sections, bending rubber, valve sets, water bottle and insertion tube
+- 21 Repair Tools & Test Equipment — 7 part numbers (e.g. SVP-ALT350) — automatic leak tester (dry & wet, dual scope), light guide transmission tester, repair tool kit, vacuum pump rubber tool kit, UV-cure adhesive, epoxy/RTV kit, coil pipe ring separator
+- 22 Consumables & Bulk Parts — 6 part numbers (e.g. SVP-MB358-10) — semi-disposable biopsy valve MB-358 (10-pack), C-cover, O-ring & seal kit, soaking cap MH-553, disposable valve bulk (100–10,000 pcs), PENTAX stress boot
+- 23 Rigid & Veterinary Scope Parts — 5 part numbers (e.g. SVP-RIGID-LC4) — rigid scope Ø4 mm light cable, light post adapter, C-mount endocoupler 18–35 mm, veterinary 3.5 m insertion tube, veterinary 3.5 m scope parts
 
 ## Strengths — what a buyer can expect
 
@@ -103,6 +120,6 @@
 
 ## Español (resumen)
 
-- SCOPVEX — repuestos alternativos compatibles con OEM para endoscopios flexibles Olympus, PENTAX y Fujinon: 114 números de parte en 18 categorías. Versión en español: https://scopvex.com/es/
+- SCOPVEX — repuestos alternativos compatibles con OEM para endoscopios flexibles Olympus, PENTAX y Fujinon: 144 números de parte en 23 categorías. Versión en español: https://scopvex.com/es/
 - Precios: no se publican. Precio bajo consulta — Price confirmed in written quotation, por pieza y cantidad.
 - Cotización sin cuenta: https://sbenergy.co.kr/?lang=en&topic=medical#contact · a01041425098@gmail.com · +82-1522-1506 (Robert Kim · English / Spanish).
