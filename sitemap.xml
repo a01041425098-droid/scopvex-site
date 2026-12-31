@@ -25,9 +25,16 @@
   </url>
   <url>
     <loc>https://scopvex.com/guides/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/guides/id-endoscope-repair-parts-import-checklist/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://scopvex.com/guides/id-endoscope-repair-parts-import-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scopvex.com/guides/id-endoscope-repair-parts-import-checklist/"/>
   </url>
   <url>
     <loc>https://scopvex.com/guides/th-endoscope-repair-parts-compatibility-checklist/</loc>

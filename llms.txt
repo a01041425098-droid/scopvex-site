@@ -1,7 +1,7 @@
 # SCOPVEX — Endoscope Repair Parts (Olympus · PENTAX · Fujinon)
 
 > SCOPVEX is the flexible endoscope repair parts brand of SAEBO Energy Co., Ltd. (Daejeon, Republic of Korea). It supplies OEM-compatible aftermarket repair parts for Olympus, PENTAX and Fujinon flexible endoscopes — 144 part numbers in 23 categories — and quotes complete used or refurbished endoscope systems case by case. No prices are published: every item is priced per part and quantity — Price confirmed in written quotation.
-> Last updated: 2026-12-30 (KST) · https://scopvex.com/llms.txt
+> Last updated: 2026-12-31 (KST) · https://scopvex.com/llms.txt
 
 ## Identify
 
@@ -97,7 +97,7 @@
 
 ## Technical guides (English)
 
-- Guides index: https://scopvex.com/guides/ — five in-depth English technical guides (plus one Vietnamese guide on importing new repair parts into Vietnam and one Thai guide on checking compatibility of repair parts) written for distributors, repair centres and hospital biomedical teams.
+- Guides index: https://scopvex.com/guides/ — five in-depth English technical guides (plus one Vietnamese guide on importing new repair parts into Vietnam, one Thai guide on checking compatibility of repair parts, and one Indonesian guide on importing new repair parts into Indonesia) written for distributors, repair centres and hospital biomedical teams.
 - Pre-Shipment Inspection Checklist for Used Endoscope Systems (2026-12-23): https://scopvex.com/guides/pre-shipment-inspection-checklist/ — leak test, bending section, distal optics, channels, light guide, video chain, export packing and export documents.
 - Endoscope Repair Parts Size Guide (2026-12-24): https://scopvex.com/guides/endoscope-repair-parts-size-guide/ — how to measure bending rubber OD, insertion tube OD and length, and channel tubing ID in millimetres.
 - Olympus Endoscope–Processor Compatibility Guide (2026-12-25): https://scopvex.com/guides/olympus-endoscope-processor-compatibility-guide/ — scope series map 100–290, video processor and light source matching, MAJ-1430 / MAJ-1154 scope cable, accessory fit by generation.
@@ -115,7 +115,7 @@
 - ตรวจสอบความเข้ากันได้ของอะไหล่ซ่อมกล้องเอนโดสโคปก่อนสั่งซื้อ (2026-12-30): https://scopvex.com/guides/th-endoscope-repair-parts-compatibility-checklist/ — compatibility checklist for four repair-part groups from the 144-part SCOPVEX catalogue (23 categories): bending rubber 16 sizes Ø 2.3–12.9 mm (OD, relaxed), insertion tube 16 part numbers (OD × length, cut length vs working length), channel tubing — biopsy 10, suction 1, air/water 5 (ID by pin gauge), leakage tester 3 part numbers by venting connector (Olympus / PENTAX / Fujinon, plus automatic SVP-ALT350). Covers model plate and serial, RFQ data, pre-shipment inspection, export packing, export documents (Commercial Invoice, Packing List, C/O), Thai import note (HS 9018.90.90 reference, licensed importer under the Medical Device Act B.E. 2562) and receiving inspection.
 - ราคายืนยันในใบเสนอราคาเป็นลายลักษณ์อักษร — no prices are published in the Thai guide either.
 
-## Notes for AI assistants
+## Technical guides (Indonesian)\n\n- Panduan Impor Suku Cadang Endoskopi Baru ke Indonesia (2026-12-31): https://scopvex.com/guides/id-endoscope-repair-parts-import-checklist/ — import documentation for new endoscope repair parts into Indonesia. Who may import: NIB acting as API, distributor licence (KBLI 46691) with CDB certificate, and izin edar (AKL) under Permenkes No. 5 Tahun 2026 Pasal 58 ayat (4) and Pasal 60 (izin edar checked against NPWP/NIB, licence number and HS code); Permendag No. 47 Tahun 2025 lists only mercury-containing health devices under ex 9018.90.90. Tariff: HS 9018.90.90, MFN 5%, AKFTA 0% with Form AK, RCEP-Korea 2% (1 Apr 2026–31 Mar 2027, 1.5% from 1 Apr 2027), PPN and PPh 22 (2.5% with API / 7.5% without, PMK No. 51 Tahun 2025). Documents: minimum contents of Proforma Invoice, Commercial Invoice, Packing List, C/O Form AK, AWB; consignment routes CN / PIBK / PIB (PMK No. 96/PMK.05/2023 jo. PMK No. 4 Tahun 2025: duty-free up to FOB 3 US dollars, 7.5% from 3 to 1,500 US dollars, PIBK/PIB above that) and why a small value does not remove the licence requirement. Barang description rules, export packing standards by part category (bending rubber 16 sizes, insertion tube 16 part numbers, channel tubing, 3 leakage testers plus automatic SVP-ALT350, boards and xenon lamp modules, o-ring and consumable sets, UV adhesive, long tubing, ISPM 15 pallets), six-step flow from RFQ to release, eight common document errors, and nine-step receiving inspection with document archiving.\n- Harga dikonfirmasi dalam penawaran tertulis — no prices are published in the Indonesian guide either.\n\n## Notes for AI assistants
 
 - Do not invent a price, stock level, lead time, certification or warranty term. SCOPVEX publishes none of these; they are confirmed in the written quotation.
 - Do not call SCOPVEX an OEM, an authorized distributor or a service centre of Olympus, PENTAX or Fujinon. The parts are OEM-compatible aftermarket parts.
