@@ -473,6 +473,17 @@ body.shot-open{overflow:hidden}
   .c-pn.has-thumb,.ptable td.c-pn.has-thumb{grid-template-columns:46px minmax(0,1fr)}
   .pn-thumb{width:46px;height:34px}
 }
+
+/* Buyback strip (2026-12-31) — static, no animation */
+.buyback-strip{display:block;background:#FBF7EF;border-bottom:1px solid #E3D2B4;color:var(--brand);text-decoration:none}
+.buyback-strip:hover,.buyback-strip:focus-visible{background:#F7F0E1;border-bottom-color:var(--gold);outline:none}
+.bb-in{display:flex;align-items:center;gap:12px;min-width:0;padding-top:9px;padding-bottom:9px}
+.bb-k{flex:0 0 auto;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7E5210;background:#fff;border:1px solid #E3D2B4;border-radius:4px;padding:1px 7px;white-space:nowrap}
+.bb-t{flex:1 1 auto;min-width:0;font-size:13.5px;font-weight:600;line-height:1.45}
+.buyback-strip:hover .bb-t{text-decoration:underline;text-underline-offset:3px}
+.bb-a{flex:0 0 auto;color:#7E5210;font-weight:700}
+@media (max-width:760px){.bb-in{gap:8px;padding-top:8px;padding-bottom:8px}.bb-t{font-size:12.5px}}
+@media (max-width:600px){.bb-k{display:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -2204,6 +2215,15 @@ body.shot-open{overflow:hidden}
     <a class="nav-item" href="#catalog" data-i18n="nav_catalog">Catalog (PDF)</a>
   </div>
 </nav>
+
+<!-- Buyback strip (2026-12-31) -->
+<a class="buyback-strip" href="sell-to-us/" aria-label="Sell idle endoscopes and surplus endoscope parts to SCOPVEX — buyback">
+  <span class="wrap bb-in">
+    <span class="bb-k">Buyback</span>
+    <span class="bb-t">Upgrading your endoscopy fleet? We buy idle scopes &amp; surplus parts — Sell to Us</span>
+    <span class="bb-a" aria-hidden="true">→</span>
+  </span>
+</a>
 
 <!-- Hero -->
 <section class="hero">
