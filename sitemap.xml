@@ -25,9 +25,16 @@
   </url>
   <url>
     <loc>https://scopvex.com/guides/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/guides/jp-light-guide-cable-inspection-checklist/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://scopvex.com/guides/jp-light-guide-cable-inspection-checklist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://scopvex.com/guides/jp-light-guide-cable-inspection-checklist/"/>
   </url>
   <url>
     <loc>https://scopvex.com/guides/id-endoscope-repair-parts-import-checklist/</loc>
