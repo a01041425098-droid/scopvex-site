@@ -1,7 +1,7 @@
 # SCOPVEX — Endoscope Repair Parts (Olympus · PENTAX · Fujinon)
 
 > SCOPVEX is the flexible endoscope repair parts brand of SAEBO Energy Co., Ltd. (Daejeon, Republic of Korea). It supplies OEM-compatible aftermarket repair parts for Olympus, PENTAX and Fujinon flexible endoscopes — 164 part numbers in 25 categories — and quotes complete used or refurbished endoscope systems case by case. No prices are published: every item is priced per part and quantity — Price confirmed in written quotation.
-> Last updated: 2027-01-01 (KST) · https://scopvex.com/llms.txt
+> Last updated: 2027-01-02 (KST) · https://scopvex.com/llms.txt
 
 ## Identify
 
@@ -115,6 +115,16 @@
 - Endoscope Leakage Tester Buyer's Guide (2026-12-27): https://scopvex.com/guides/leakage-tester-buyers-guide/ — Olympus, PENTAX and Fujinon venting connectors, manufacturer-published pressure bands, dry test and wet leak test steps.
 - Olympus Air/Water & Suction Valve and Nozzle Guide (2026-12-28): https://scopvex.com/guides/olympus-valve-nozzle-guide/ — identify the air/water valve (hole in the top) and suction valve, choose AW0010 / SW0020 (140/160/180 series) or AW0030 / SW0040 (100/130 series), AWNOLYGAS (GAS) and AWNOLYCOL (COL) AISI 304 distal nozzles, WBOLY water bottle, and the Olympus-published 10 cm air-feeding and lens-washing checks.
 - The guides are general B2B technical information, not medical advice. Prices are never published in the guides: Price confirmed in written quotation.
+
+## Interactive tool — Endoscope Compatibility Finder
+
+- URL: https://scopvex.com/tools/compatibility/ — free one-page tool, no account, no server call; JavaScript only for the selector, the full table is static.
+- Pick a video processor button or type a processor or scope model (e.g. CV-190, GIF-H290, EPK-i7010, EG-760R, CV-1500). The page shows the listed scope series with representative models, the connector or cable each series needs, the light source pairing and one point to confirm before purchase.
+- Processors covered (9): Olympus CV-180 (EVIS EXERA II), CV-190 (EVIS EXERA III), CV-1500 (EVIS X1), CV-260 / CV-260SL (EVIS LUCERA), CV-290 (EVIS LUCERA ELITE); Fujifilm VP-7000 (ELUXEO 7000, with BL-7000), EP-6000 (ELUXEO Lite 6000, built-in LED); PENTAX EPK-i7000, EPK-i7010 (OPTIVISTA plus).
+- Cables and connectors named: Olympus MAJ-1430 videoscope cable for CV-180 / CV-190 with 100–180-series scopes; MAJ-1154 videoscope cable LUCERA for H260 models (not MH-977); MAJ-1911 videoscope cable for 240/260-series scopes on CV-290; MAJ-1411, MH-966, MAJ-1567 light source connection cables on CV-180; Fujifilm interface cable CC7-101 between VP-7000 and BL-7000, and the two-part connection of 600/500-system scopes; PENTAX scopes plug directly into the processor.
+- Statements are from the manufacturers' published manuals, brochures and approvals (Olympus CV-180 manual, CV-290 brochure, 260-series manual, Endoscope Overview footnotes, FDA 510(k) K222584, EVIS X1 installation manual; FUJIFILM VP-7000 / BL-7000 operation manuals, EP-6000 operation manual and approval 230AABZX00025000; PENTAX EPK-i7000 / EPK-i7010 Instructions for Use). Where the tool and the system chart of the buyer's unit differ, the system chart governs.
+- Combinations not printed on a published list are labelled "Confirm serial / connector" and are not stated as compatible: do not treat them as confirmed. SCOPVEX checks the exact model, serial number and connector photo in writing before the quotation.
+- The tool publishes no prices. Price confirmed in written quotation.
 
 ## Technical guides (Vietnamese)
 

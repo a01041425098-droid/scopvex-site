@@ -30,6 +30,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://scopvex.com/tools/compatibility/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://scopvex.com/guides/jp-light-guide-cable-inspection-checklist/</loc>
     <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
