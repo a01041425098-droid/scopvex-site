@@ -1,6 +1,6 @@
 # SCOPVEX — Endoscope Repair Parts (Olympus · PENTAX · Fujinon)
 
-> SCOPVEX is the flexible endoscope repair parts brand of SAEBO Energy Co., Ltd. (Daejeon, Republic of Korea). It supplies OEM-compatible aftermarket repair parts for Olympus, PENTAX and Fujinon flexible endoscopes — 164 part numbers in 25 categories — and quotes complete used or refurbished endoscope systems case by case. No prices are published: every item is priced per part and quantity — Price confirmed in written quotation.
+> SCOPVEX is the flexible endoscope repair parts brand of SAEBO Energy Co., Ltd. (Daejeon, Republic of Korea). It supplies OEM-compatible aftermarket repair parts for Olympus, PENTAX and Fujinon flexible endoscopes — 184 part numbers in 27 categories — and quotes complete used or refurbished endoscope systems case by case. No prices are published: every item is priced per part and quantity — Price confirmed in written quotation.
 > Last updated: 2027-01-02 (KST) · https://scopvex.com/llms.txt
 
 ## Identify
@@ -22,7 +22,7 @@
 
 ## Request a quotation — no account needed
 
-1. Find the part by scope model or part number: https://scopvex.com/?q=GIF-H260 (example queries: GIFQ140, CFQ140, GIF-H260) or use the 164-part table at https://scopvex.com/#parts.
+1. Find the part by scope model or part number: https://scopvex.com/?q=GIF-H260 (example queries: GIFQ140, CFQ140, GIF-H260) or use the 184-part table at https://scopvex.com/#parts.
 2. Add the part numbers and quantities to the Inquiry List. The page generates the request text — send it by email (a01041425098@gmail.com) or copy it into your own email.
 3. Or send the request through the online quotation form (no account needed, English labels, "Medical device export" preselected):
    https://sbenergy.co.kr/?lang=en&topic=medical#contact
@@ -32,7 +32,7 @@
 
 ## New parts — December 2026 (30 items, categories 19–23)
 
-- New parts index (all 50 new items with representative images): https://scopvex.com/parts/
+- New parts index (all 70 new items with representative images): https://scopvex.com/parts/
 - 30 new OEM-compatible aftermarket part numbers in five new categories (19–23), each with its own detail page: https://scopvex.com/parts/{slug}.html
 - Every item is Price on request — no prices are published on the detail pages either.
 - Images on the new part pages are representative reference images — the actual part photo/video is confirmed before shipment.
@@ -42,28 +42,37 @@
 - 22 Consumables & Bulk Parts (6): SVP-MB358-10 semi-disposable biopsy valve MB-358 (10-pack) · SVP-CCOVER C-cover distal end cap · SVP-ORING-KIT O-ring & seal kit · SVP-SOAK-CAP soaking cap MH-553/MAJ-639 · SVP-DISP-VALVE disposable valve set bulk 100–10,000 pcs · SVP-PTX-BOOT PENTAX stress boot
 - 23 Rigid & Veterinary Scope Parts (5): SVP-RIGID-LC4 rigid endoscope fiber-optic light cable Ø4 mm · SVP-LPA light post adapter Storz ↔ Olympus/Stryker/ACMI · SVP-CMNT-ZOOM C-mount endocoupler 18–35 mm zoom · SVP-VET-IT35 veterinary 3.5 m insertion tube · SVP-VET-3P veterinary 3.5 m scope parts
 
-## New parts — January 2027 (20 items, categories 24–25)
+## New parts — 1 January 2027 (20 items, categories 24–25)
 
-- New parts index (50 new items with representative images): https://scopvex.com/parts/
+- New parts index (all 70 new items with representative images): https://scopvex.com/parts/
 - 20 new OEM-compatible aftermarket part numbers in two new categories (24–25), each with its own detail page: https://scopvex.com/parts/{slug}.html
 - Every item is Price on request — no prices are published on the detail pages either.
 - Images on the new part pages are representative reference images — the actual part photo/video is confirmed before shipment.
 - 24 Flexible Endoscope Core Parts (13): SVP-OLY-BSA-GI Olympus gastro bending section assembly · SVP-OLY-BSA-CF Olympus colonoscope bending section assembly · SVP-PTX-BSC PENTAX bending section assembly with coil pipe · SVP-FJN-BSC Fujinon bending section assembly with coil pipe · SVP-PTX-CPA PENTAX coil pipe assembly · SVP-FJN-CPA Fujinon coil pipe assembly · SVP-PTX-ITF-GI PENTAX gastro insertion tube with fittings · SVP-PTX-ITF-CF PENTAX colonoscope insertion tube with fittings · SVP-FJN-ITF-GI Fujinon gastro insertion tube with fittings · SVP-FJN-ITF-CF Fujinon colonoscope insertion tube with fittings · SVP-FJN-LGT Fujinon standard light guide tube · SVP-PTX-PULLEY PENTAX U/P/L/R pulley assembly · SVP-AWIRE-020 angulation wire Ø0.20 mm 1×19
 - 25 Channel, Nozzle & Lumen Parts (7): SVP-FJN-NZ Fujinon air/water nozzle · SVP-JET-CH universal jet channel · SVP-SUC-UNI universal suction channel · SVP-BY-PTX-WH PENTAX white biopsy channel · SVP-BY-FJN-WH Fujinon white biopsy channel · SVP-AWC-PTX PENTAX air/water channel · SVP-AWC-FJN Fujinon air/water channel
 
+## New parts — 2 January 2027 (20 items, categories 26–27)
+
+- New parts index (all 70 new items with representative images): https://scopvex.com/parts/
+- 20 new OEM-compatible aftermarket part numbers in two new categories (26–27), each with its own detail page: https://scopvex.com/parts/{slug}.html
+- Every item is Price on request — no prices are published on the detail pages either.
+- Images on the new part pages are representative reference images — the actual part photo/video is confirmed before shipment.
+- 26 Light Guide, Lens & Signal Parts (11): SVP-LGB-OLY-GI Olympus gastro light guide bundle · SVP-LGB-OLY-CF Olympus colonoscope light guide bundle · SVP-LGB-PTX-GI PENTAX gastro light guide bundle · SVP-LGB-PTX-CF PENTAX colonoscope light guide bundle · SVP-LGB-FJN-GI Fujinon gastro light guide bundle · SVP-LGB-FJN-CF Fujinon colonoscope light guide bundle · SVP-LGLENS universal light guide lens · SVP-LGLENS-ASM light guide lens assembly · SVP-FRIBBON Olympus flexible ribbon · SVP-PIGTAIL-1588 connection cable (pigtail) MAJ-1588 · SVP-PIGTAIL-1430 connection cable (pigtail) MAJ-1430
+- 27 Buttons, Stoppers & Angulation Parts (9): SVP-PTX-BTN1 PENTAX button 1 · SVP-PTX-BTN2 PENTAX button 2 · SVP-PTX-BTN3 PENTAX button 3 · SVP-PTX-BTN4 PENTAX button 4 · SVP-CPSTOP-GI coil pipe stopper set of 3 (gastro) · SVP-CPSTOP-CF coil pipe stopper set of 3 (colono) · SVP-CP-ALIGN coil pipe alignment tree · SVP-FJN-DRUMW Fujinon drum wire · SVP-OLY-KNOB Olympus control knob
+
 ## What SCOPVEX supplies
 
 - OEM-compatible aftermarket flexible endoscope repair parts. Not OEM-branded: brand names and model numbers (Olympus, PENTAX, Fujinon, Machida) are used for compatibility reference only. SCOPVEX is not affiliated with, or endorsed by, the original equipment manufacturers.
-- 164 part numbers in 25 categories. 60 universal-fit parts across 11 categories are compatible across brands; 2 Machida-fit parts are listed under All Parts only.
-- Compatibility counts from the 164-item catalog: Olympus-fit 132 part numbers · PENTAX-fit 84 · Fujinon-fit 78 (each count includes universal-fit parts).
-- The full 164-item table — Part No., Category, Compatibility, Fits Models, Specs (OD / ID / Length) — is published as plain HTML on https://scopvex.com/#parts and is readable without JavaScript. The 50 new items (categories 19–25) also have individual detail pages at https://scopvex.com/parts/{slug}.html with a representative image, specification table, compatibility notes and FAQ. Every one of the 114 items in categories 01–18 now shows a representative studio reference image in the catalog table (https://scopvex.com/#parts — click the thumbnail or part number to open the image preview) and in the full gallery at https://scopvex.com/parts/#legacy. All images are representative reference images — the actual part photo/video is confirmed before shipment.
+- 184 part numbers in 27 categories. 65 universal-fit parts across 13 categories are compatible across brands; 2 Machida-fit parts are listed under All Parts only.
+- Compatibility counts from the 184-item catalog: Olympus-fit 143 part numbers · PENTAX-fit 95 · Fujinon-fit 86 (each count includes universal-fit parts).
+- The full 184-item table — Part No., Category, Compatibility, Fits Models, Specs (OD / ID / Length) — is published as plain HTML on https://scopvex.com/#parts and is readable without JavaScript. The 70 new items (categories 19–27) also have individual detail pages at https://scopvex.com/parts/{slug}.html with a representative image, specification table, compatibility notes and FAQ. Every one of the 114 items in categories 01–18 now shows a representative studio reference image in the catalog table (https://scopvex.com/#parts — click the thumbnail or part number to open the image preview) and in the full gallery at https://scopvex.com/parts/#legacy. All images are representative reference images — the actual part photo/video is confirmed before shipment.
 - Parts are supplied new.
 - Angulation wire is supplied per meter; other items per unit.
 - Parts not listed: Olympus EVIS EXERA III (190) / LUCERA ELITE (290), PENTAX and Fujinon parts are also available upon request — include the endoscope model and the required part name in your RFQ.
 - Complete used or refurbished endoscope systems are quoted case by case — send the model, quantity and destination country to a01041425098@gmail.com.
 - Duplicate part numbers carry a size or variant note (e.g. LGCSTZGNRMJT 2300 mm / 3000 mm; BYCOLYALL3.2 transparent / white). Three Olympus Stress Boot items are listed by insertion tube Ø (9.8 / 9.2 / 9.0 mm; part number pending).
 
-## Categories (25)
+## Categories (27)
 
 - 01 Bending Section — 9 part numbers (e.g. BSTOLYCFQ14012.9)
 - 02 Biopsy Channel — 10 part numbers (e.g. BYCOLYALL2.6)
@@ -88,6 +97,8 @@
 - 21 Repair Tools & Test Equipment — 7 part numbers (e.g. SVP-ALT350) — automatic leak tester (dry & wet, dual scope), light guide transmission tester, repair tool kit, vacuum pump rubber tool kit, UV-cure adhesive, epoxy/RTV kit, coil pipe ring separator
 - 22 Consumables & Bulk Parts — 6 part numbers (e.g. SVP-MB358-10) — semi-disposable biopsy valve MB-358 (10-pack), C-cover, O-ring & seal kit, soaking cap MH-553, disposable valve bulk (100–10,000 pcs), PENTAX stress boot
 - 23 Rigid & Veterinary Scope Parts — 5 part numbers (e.g. SVP-RIGID-LC4) — rigid scope Ø4 mm light cable, light post adapter, C-mount endocoupler 18–35 mm, veterinary 3.5 m insertion tube, veterinary 3.5 m scope parts
+- 26 Light Guide, Lens & Signal Parts — 11 part numbers (e.g. SVP-LGB-OLY-GI) — light guide bundles for Olympus / PENTAX / Fujinon gastroscopes and colonoscopes (gastro, colono), light guide lens, light guide lens assembly, flexible ribbon (Olympus), connection cable pigtail MAJ-1588, connection cable pigtail MAJ-1430
+- 27 Buttons, Stoppers & Angulation Parts — 9 part numbers (e.g. SVP-PTX-BTN1) — PENTAX control-section buttons 1–4, coil pipe stopper set of 3 (gastro, colono), coil pipe alignment tree, Fujinon drum wire, Olympus control knob
 - 24 Flexible Endoscope Core Parts — 13 part numbers (e.g. SVP-OLY-BSA-GI) — bending section assemblies (Olympus gastro/colono), bending section assembly with coil pipe (PENTAX, Fujinon), coil pipe assembblies (PENTAX, Fujinon), insertion tubes with fittings (PENTAX, Fujinon gastro/colono), Fujinon standard light guide tube, PENTAX U/P/L/R pulley assembly, angulation wire Ø0.20 mm 1×19
 - 25 Channel, Nozzle & Lumen Parts — 7 part numbers (e.g. SVP-FJN-NZ) — Fujinon air/water nozzle, universal jet channel, universal suction channel, white biopsy channels (PENTAX, Fujinon), PENTAX and Fujinon air/water channels
 
@@ -133,7 +144,7 @@
 
 ## Technical guides (Thai)
 
-- ตรวจสอบความเข้ากันได้ของอะไหล่ซ่อมกล้องเอนโดสโคปก่อนสั่งซื้อ (2026-12-30): https://scopvex.com/guides/th-endoscope-repair-parts-compatibility-checklist/ — compatibility checklist for four repair-part groups from the 164-part SCOPVEX catalogue (25 categories): bending rubber 16 sizes Ø 2.3–12.9 mm (OD, relaxed), insertion tube 16 part numbers (OD × length, cut length vs working length), channel tubing — biopsy 10, suction 1, air/water 5 (ID by pin gauge), leakage tester 3 part numbers by venting connector (Olympus / PENTAX / Fujinon, plus automatic SVP-ALT350). Covers model plate and serial, RFQ data, pre-shipment inspection, export packing, export documents (Commercial Invoice, Packing List, C/O), Thai import note (HS 9018.90.90 reference, licensed importer under the Medical Device Act B.E. 2562) and receiving inspection.
+- ตรวจสอบความเข้ากันได้ของอะไหล่ซ่อมกล้องเอนโดสโคปก่อนสั่งซื้อ (2026-12-30): https://scopvex.com/guides/th-endoscope-repair-parts-compatibility-checklist/ — compatibility checklist for four repair-part groups from the 184-part SCOPVEX catalogue (27 categories): bending rubber 16 sizes Ø 2.3–12.9 mm (OD, relaxed), insertion tube 16 part numbers (OD × length, cut length vs working length), channel tubing — biopsy 10, suction 1, air/water 5 (ID by pin gauge), leakage tester 3 part numbers by venting connector (Olympus / PENTAX / Fujinon, plus automatic SVP-ALT350). Covers model plate and serial, RFQ data, pre-shipment inspection, export packing, export documents (Commercial Invoice, Packing List, C/O), Thai import note (HS 9018.90.90 reference, licensed importer under the Medical Device Act B.E. 2562) and receiving inspection.
 - ราคายืนยันในใบเสนอราคาเป็นลายลักษณ์อักษร — no prices are published in the Thai guide either.
 
 ## Technical guides (Indonesian)
@@ -143,7 +154,7 @@
 
 ## Technical guides (Japanese)
 
-- ライトガイドケーブル（2300 / 3000 mm）と光源照明の点検・選定チェックリスト (2027-01-01): https://scopvex.com/guides/jp-light-guide-cable-inspection-checklist/ — light guide cable and light source illumination inspection and selection checklist. Light path in four sections (lamp, light guide cable, scope illumination bundle / umbilical light guide tube, connector seating). Light guide cable LGCSTZGNRMJT in 2300 mm and 3000 mm (Universal, MJT); illumination bundle ILBGeneralALLBRO / ILBGeneralALLGAS / ILBGeneralALLCOL (BRO / GAS / COL type, Olympus / Fujinon / PENTAX); umbilical light guide tube LGOLYMJT13.0X1446 (Olympus, Ø13.0 × 1446 mm), LGPTXMJT14.2X1445 (PENTAX, Ø14.2 × 1445 mm), LGPTXMJT Y-size (Fujinon, Ø18.5 / 9.5 × 1550 mm) and SVP-FJN-LGT (Fujinon standard type); 300 W xenon lamp module SVP-XL300 (MD-631 / MAJ-1817 reference; Olympus CLV-190, CLV-290SL, CLV-S400, CLV-180/160, CLV-260SL; 500–1,000 h) and lamp ignition board SVP-CLV190-IG (CLV-190); light guide transmission tester SVP-LGT-TEST; rigid Ø4 mm light cable SVP-RIGID-LC4 (1.8 / 2.5 / 3.0 m, autoclavable); light post adapter SVP-LPA. Six-step dim-image troubleshooting (lamp hour meter → clean both end faces → swap a known-good cable → transmission % → scope distal dark dots → connector seating), how to read end-face contamination and fibre breakage (dark dots; approx. 10–20% breakage as a repair guideline per a manufacturer IFU; 20–25% in another inspection guide), lamp life (Olympus CLV-190 specification: 300 W xenon short-arc, approx. 500 hours continuous use), eight common mistakes, RFQ and nine-step receiving inspection, and a note on 医薬品医療機器等法 (PMD Act) — technical information only, no advice on Japanese distribution or repair procedures. Catalog 164 part numbers in 25 categories (2027-01-01).
+- ライトガイドケーブル（2300 / 3000 mm）と光源照明の点検・選定チェックリスト (2027-01-01): https://scopvex.com/guides/jp-light-guide-cable-inspection-checklist/ — light guide cable and light source illumination inspection and selection checklist. Light path in four sections (lamp, light guide cable, scope illumination bundle / umbilical light guide tube, connector seating). Light guide cable LGCSTZGNRMJT in 2300 mm and 3000 mm (Universal, MJT); illumination bundle ILBGeneralALLBRO / ILBGeneralALLGAS / ILBGeneralALLCOL (BRO / GAS / COL type, Olympus / Fujinon / PENTAX); umbilical light guide tube LGOLYMJT13.0X1446 (Olympus, Ø13.0 × 1446 mm), LGPTXMJT14.2X1445 (PENTAX, Ø14.2 × 1445 mm), LGPTXMJT Y-size (Fujinon, Ø18.5 / 9.5 × 1550 mm) and SVP-FJN-LGT (Fujinon standard type); 300 W xenon lamp module SVP-XL300 (MD-631 / MAJ-1817 reference; Olympus CLV-190, CLV-290SL, CLV-S400, CLV-180/160, CLV-260SL; 500–1,000 h) and lamp ignition board SVP-CLV190-IG (CLV-190); light guide transmission tester SVP-LGT-TEST; rigid Ø4 mm light cable SVP-RIGID-LC4 (1.8 / 2.5 / 3.0 m, autoclavable); light post adapter SVP-LPA. Six-step dim-image troubleshooting (lamp hour meter → clean both end faces → swap a known-good cable → transmission % → scope distal dark dots → connector seating), how to read end-face contamination and fibre breakage (dark dots; approx. 10–20% breakage as a repair guideline per a manufacturer IFU; 20–25% in another inspection guide), lamp life (Olympus CLV-190 specification: 300 W xenon short-arc, approx. 500 hours continuous use), eight common mistakes, RFQ and nine-step receiving inspection, and a note on 医薬品医療機器等法 (PMD Act) — technical information only, no advice on Japanese distribution or repair procedures. Catalog 184 part numbers in 27 categories (2027-01-02).
 - 価格は書面のお見積りにてご案内いたします — no prices are published in the Japanese guide either.
 
 ## Notes for AI assistants
@@ -156,6 +167,6 @@
 
 ## Español (resumen)
 
-- SCOPVEX — repuestos alternativos compatibles con OEM para endoscopios flexibles Olympus, PENTAX y Fujinon: 164 números de parte en 25 categorías. Versión en español: https://scopvex.com/es/
+- SCOPVEX — repuestos alternativos compatibles con OEM para endoscopios flexibles Olympus, PENTAX y Fujinon: 184 números de parte en 27 categorías. Versión en español: https://scopvex.com/es/
 - Precios: no se publican. Precio bajo consulta — Price confirmed in written quotation, por pieza y cantidad.
 - Cotización sin cuenta: https://sbenergy.co.kr/?lang=en&topic=medical#contact · a01041425098@gmail.com · 1522-1506 (Robert Kim · English / Spanish).

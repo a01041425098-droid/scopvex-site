@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://scopvex.com/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://scopvex.com/"/>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://scopvex.com/es/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://scopvex.com/"/>
@@ -90,7 +90,7 @@
   </url>
   <url>
     <loc>https://scopvex.com/parts/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -347,6 +347,106 @@
   <url>
     <loc>https://scopvex.com/parts/fujinon-air-water-channel.html</loc>
     <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/olympus-light-guide-bundle-gastro.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/olympus-light-guide-bundle-colono.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/pentax-light-guide-bundle-gastro.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/pentax-light-guide-bundle-colono.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/fujinon-light-guide-bundle-gastro.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/fujinon-light-guide-bundle-colono.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/light-guide-lens-universal.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/light-guide-lens-assembly-universal.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/flexible-ribbon-olympus.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/connection-cable-pigtail-maj-1588.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/connection-cable-pigtail-maj-1430.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/pentax-button-1.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/pentax-button-2.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/pentax-button-3.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/pentax-button-4.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/coil-pipe-stopper-set-gastro.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/coil-pipe-stopper-set-colono.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/coil-pipe-alignment-tree.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/fujinon-drum-wire.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://scopvex.com/parts/olympus-control-knob.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
